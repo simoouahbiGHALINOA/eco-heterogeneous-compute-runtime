@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-heterogeneous-compute-runtime) | [README](https://github.com/simoouahbiGHALINOA/eco-heterogeneous-compute-runtime#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-heterogeneous-compute-runtime/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🖥️ Heterogeneous Compute Runtime
+
+**About 💨:** Heterogeneous Compute Runtime is an ECO-SYS project concept for ⚙️ Compute and acceleration, documented in a dedicated repository.
+
+💻 **Website:** [https://simoouahbighalinoa.github.io/eco-heterogeneous-compute-runtime/](https://simoouahbighalinoa.github.io/eco-heterogeneous-compute-runtime/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥡
+
+🐺 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
